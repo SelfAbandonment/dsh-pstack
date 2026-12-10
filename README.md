@@ -82,6 +82,7 @@ notice is preserved in `LICENSE-UPSTREAM-MIT` and must travel with copies.
 
 ## Publishing
 
-The `Publish` workflow publishes to npm when a GitHub release is published.
-It needs an `NPM_TOKEN` repository secret with publish rights on the scope.
-Without the secret the workflow fails at the auth step and changes nothing.
+The `Publish` workflow attaches a tarball to each GitHub release and publishes
+to npm when an `NPM_TOKEN` repository secret is configured with publish rights
+on the scope. Without the secret, it skips npm publishing; an invalid token
+still causes the publish step to fail.
