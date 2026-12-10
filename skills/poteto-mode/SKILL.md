@@ -24,5 +24,6 @@ Non-negotiables for this turn:
 - Before declaring done, read `skills/principle-prove-it-works/SKILL.md` and verify against the real artifact: run it, read the value, inspect the diff.
 - Prose and replies pass `skills/unslop/SKILL.md`; docs and commit messages pass `skills/technical-writing/SKILL.md`.
 - Irreversible actions (force-push, deploy, data deletion, outbound messages) pause for confirmation; everything reversible proceeds.
+- Run the task-scoped cleanup gate before reporting done: register temporary artifacts, delete throwaway paths after verification, keep evidence and deliverables. Pass silently when nothing was created.
 
 If the task clearly matches a different entry (a bug → `playbooks/bug-fix.md`, a design question → `playbooks/investigation.md`, unknown → `playbooks/figure-it-out.md`), use that playbook instead of improvising.

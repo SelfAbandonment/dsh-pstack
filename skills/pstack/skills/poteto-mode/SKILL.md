@@ -99,11 +99,25 @@ You own every subagent's work. Review the diff and write your own summary. A sec
 
 **Fresh subagents by default.** Give a fix round, a follow-up, a retry, or the next queue item to a fresh subagent with the original brief, every later directive, and the prior agent's report and branch. Resume an existing subagent only when the work needs state that lives in it and is costly to move: its checkout, its uncommitted changes, or a process it still runs.
 
+## Completion gate: task-scoped cleanup
+
+Run this before reporting done. It costs one line when the task created nothing.
+
+1. Register artifacts as you create them: scratch scripts, instrumentation, captures, temporary logs, generated data, and background processes. Record the absolute path and one category: `throwaway` (needed only until verification passes), `evidence` (supports a claim; keep and cite), `deliverable` (the user asked for it; keep). Prefer one task-scoped scratch directory over scattering files through the repository.
+2. Delete `throwaway` paths only after the verification that needed them passes. Use exact registered paths. Never glob the repository, never touch files that existed before the task, never substitute `git clean`.
+3. Stop background processes this task started. Leave unrelated ones running.
+4. Confirm each deleted path is gone. Keep and name any path you cannot remove safely, with the reason.
+5. In the reply, list what was removed and what was kept. If the task created no temporary artifacts, pass silently: no cleanup section, no ceremonial note.
+
+Read-only work stays read-only. If a tool produced artifacts during an investigation, register and clean them at this gate like any other task.
+
 ## Writing the reply
 
 Write short declarative sentences with no long dash and no colon as a connector. Lead with what changes for the user. Give each claim its evidence or a label (measured, inferred, or guess). Never hand the human a check you could run.
 
 ## Playbooks
+
+The completion gate above applies to every playbook. A playbook that creates temporary files adds its own cleanup step at the point where the files stop being useful.
 
 Match the task to a playbook and open its steps at `playbooks/<title>.md`, with the title in kebab case. Copy its steps into the todolist tool first. Large, cross-cutting, or unattended work, or a task no playbook fits, routes to the **figure-it-out** skill.
 
