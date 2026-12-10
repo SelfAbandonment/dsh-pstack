@@ -57,3 +57,21 @@ cordis.patch.yml        DSH bundle patch (skill provider)
 
 PolyForm Noncommercial 1.0.0. Commercial use is not permitted. The upstream MIT
 notice is preserved in `LICENSE-UPSTREAM-MIT` and must travel with copies.
+
+## Channels
+
+- **GitHub (works now)**
+  ```powershell
+  dsh plugin --profile desktop add github:SelfAbandonment/dsh-pstack
+  ```
+- **Plugin index (Discover)**
+  Add this URL in DSH Discover or Settings > Plugin market:
+  `https://raw.githubusercontent.com/SelfAbandonment/dsh-pstack/master/index.json`
+  The index is validated with `@deepseek-ai/dsh-plugin-market-index` before every push.
+- **npm** (after a release is published): `dsh plugin add @selfabandonment/dsh-pstack`
+
+## Publishing
+
+The `Publish` workflow publishes to npm when a GitHub release is published.
+It needs an `NPM_TOKEN` repository secret with publish rights on the scope.
+Without the secret the workflow fails at the auth step and changes nothing.
