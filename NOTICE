@@ -1,0 +1,26 @@
+dsh-pstack
+==========
+
+This repository is a modified derivative of pstack:
+
+  Upstream: https://github.com/cursor/plugins (pstack/), version 0.15.51
+  Upstream license: MIT, Copyright (c) 2026 Lauren Tan
+  Upstream license text: LICENSE-UPSTREAM-MIT
+
+Modifications (2026-12), made for DeepSeek Harness:
+
+  - Repackaged the skill tree as a DSH bundle that mounts its own skill provider.
+  - Replaced host-specific tool names with DSH tools: subagent, workflow,
+    create_goal, create_worktree, todo_write, ask_user_question, plugin_manager.
+  - Added DSH-ADAPTER.md and DSH-MODELS.md.
+  - Added control skills: deslop, control-ui, control-cli.
+  - Rewrote setup and installation text for DSH; removed host product narrative.
+  - Renamed bugbot-triage.md to review-bot-triage.md.
+
+The modified work as a whole is licensed under PolyForm Noncommercial 1.0.0
+(see LICENSE). The upstream portions remain available under their original
+MIT terms; nothing here restricts rights granted by that MIT license to
+recipients of the upstream software.
+
+"pstack" and the upstream author's name are used only to credit the origin.
+No endorsement by the upstream author is implied.

@@ -1,0 +1,22 @@
+{
+  "name": "@selfabandonment/dsh-pstack",
+  "version": "0.1.0",
+  "description": "pstack for DeepSeek Harness: playbook-routed engineering workflow, 24 principles, review panels, and DSH control skills.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "private": false,
+  "type": "module",
+  "files": [
+    "skills",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "LICENSE-UPSTREAM-MIT",
+    "NOTICE"
+  ],
+  "keywords": ["dsh", "deepseek-harness", "pstack", "skills", "workflow"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

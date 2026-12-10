@@ -1,0 +1,10 @@
+# dsh-pstack: mount the packaged skills as their own provider.
+# The path resolves from this package, not from the caller's working directory.
+- insert:
+    - id: pstack-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: pstack-bundle
+        includeDefaultRoots: false
+        customSkillDirs:
+          - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('@selfabandonment/dsh-pstack/package.json')), 'skills')

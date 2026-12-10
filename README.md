@@ -1,0 +1,59 @@
+# dsh-pstack
+
+pstack for DeepSeek Harness. A playbook-routed engineering workflow: reproduce
+before fixing, name the data shape, delegate with briefs, verify against the real
+artifact, and keep prose clean.
+
+Ported from `cursor/plugins/pstack` 0.15.51 (MIT) and adapted to DSH tools.
+See `NOTICE` for the exact changes and `LICENSE` for terms.
+
+## What you get
+
+- 22 playbooks (bug fix, feature, refactor, perf, forensics, shipping, autopilot,
+  session pickup, worktree cleanup, and more)
+- 24 principles, each a leaf `SKILL.md`
+- review panels: arena, swarm, interrogate
+- control skills: `deslop`, `control-ui`, `control-cli`
+- `pstack-doctor` to verify an installation
+- `DSH-ADAPTER.md` mapping every upstream tool name to a DSH tool
+- `DSH-MODELS.md` role-to-route table used by subagents
+
+## Install
+
+As a DSH bundle:
+
+```powershell
+# local checkout
+plugin_manager install_bundle target=D:\code\dsh-pstack
+
+# or straight from git, once the repository is reachable
+dsh plugin --profile desktop add github:<owner>/dsh-pstack
+```
+
+The bundle mounts `@deepseek-ai/dsh-skill-filesystem` with a provider rooted at
+this package's `skills/` directory, so every skill and `/name` command appears
+without copying files into `~/.agents/skills`.
+
+Verify with the `pstack-doctor` skill. It reports the manifest version, playbook
+and principle counts, and whether the adapter files are present.
+
+## Use
+
+- New session with the Poteto preset, or
+- send `/poteto-mode <task>` for one turn, or
+- call a single skill: `/tdd`, `/unslop`, `/interrogate`, `/deslop`,
+  `/control-ui`, `/control-cli`, `/pstack-doctor`.
+
+## Layout
+
+```
+skills/pstack/          bundle: playbooks, principles, skills, docs, adapter
+skills/<name>/          one thin command wrapper per skill
+skills/pstack-doctor/   installation check
+cordis.patch.yml        DSH bundle patch (skill provider)
+```
+
+## License
+
+PolyForm Noncommercial 1.0.0. Commercial use is not permitted. The upstream MIT
+notice is preserved in `LICENSE-UPSTREAM-MIT` and must travel with copies.
