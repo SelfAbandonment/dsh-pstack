@@ -64,6 +64,12 @@ notice is preserved in `LICENSE-UPSTREAM-MIT` and must travel with copies.
   ```powershell
   dsh plugin --profile desktop add github:SelfAbandonment/dsh-pstack
   ```
+- **Release tarball (works now)**
+  ```powershell
+  pnpm add https://github.com/SelfAbandonment/dsh-pstack/releases/download/v0.1.0/selfabandonment-dsh-pstack-0.1.0.tgz
+  # or point DSH at it:
+  dsh plugin --profile desktop add https://github.com/SelfAbandonment/dsh-pstack/releases/download/v0.1.0/selfabandonment-dsh-pstack-0.1.0.tgz
+  ```
 - **Plugin index (Discover)**
   Add this URL in DSH Discover or Settings > Plugin market:
   `https://raw.githubusercontent.com/SelfAbandonment/dsh-pstack/master/index.json`
