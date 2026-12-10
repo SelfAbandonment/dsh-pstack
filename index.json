@@ -48,12 +48,12 @@
       },
       "versions": [
         {
-          "version": "0.2.1",
-          "publishTimestamp": 1765353000,
+          "version": "0.2.2",
+          "publishTimestamp": 1765354800,
           "source": {
             "type": "git",
             "url": "https://github.com/SelfAbandonment/dsh-pstack",
-            "commit": "31fbcaafaae05beefa3ce4fb752b106ab974bd5d"
+            "commit": "4c482bcc9c35d6c8c4099798d4b6c00c3d724e23"
           },
           "engines": {}
         }
