@@ -50,8 +50,12 @@ and principle counts, and whether the adapter files are present.
 skills/pstack/          bundle: playbooks, principles, skills, docs, adapter
 skills/<name>/          one thin command wrapper per skill
 skills/pstack-doctor/   installation check
-cordis.patch.yml        DSH bundle patch (skill provider)
+cordis.patch.yml        two rows: the skill provider and the Poteto preset
 ```
+
+The bundle also declares the Poteto agent preset: the standard tool set plus a
+persona that loads `pstack` at the start of every session. Install once and both
+the commands and the persistent mode are available.
 
 ## License
 

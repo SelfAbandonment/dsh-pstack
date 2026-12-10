@@ -1,7 +1,7 @@
 {
   "name": "@selfabandonment/dsh-pstack",
-  "version": "0.1.0",
-  "description": "pstack for DeepSeek Harness: playbook-routed engineering workflow, 24 principles, review panels, and DSH control skills.",
+  "version": "0.2.0",
+  "description": "pstack for DeepSeek Harness: playbook-routed engineering workflow, 24 principles, review panels, DSH control skills, and the Poteto session preset.",
   "license": "PolyForm-Noncommercial-1.0.0",
   "private": false,
   "type": "module",
@@ -13,7 +13,13 @@
     "LICENSE-UPSTREAM-MIT",
     "NOTICE"
   ],
-  "keywords": ["dsh", "deepseek-harness", "pstack", "skills", "workflow"],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "pstack",
+    "skills",
+    "workflow"
+  ],
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
