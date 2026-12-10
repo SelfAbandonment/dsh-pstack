@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "title": {
+    "en": "SelfAbandonment DSH Plugins",
+    "zh": "SelfAbandonment DSH 插件"
+  },
+  "description": {
+    "en": "Bundles for DeepSeek Harness.",
+    "zh": "DeepSeek Harness 的插件包。"
+  },
+  "metadata": {
+    "categories": {
+      "workflow": {
+        "title": {
+          "en": "Workflow",
+          "zh": "工作流"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@selfabandonment/dsh-pstack",
+      "title": {
+        "en": "pstack for DSH",
+        "zh": "pstack（DSH 版）"
+      },
+      "description": {
+        "en": "Playbook-routed engineering workflow with the Poteto preset: 22 playbooks, 24 principles, review panels, control skills.",
+        "zh": "带 Poteto 预设的工程工作流：22 个 playbook、24 条原则、评审面板、控制技能。"
+      },
+      "author": "SelfAbandonment",
+      "homepage": "https://github.com/SelfAbandonment/dsh-pstack",
+      "repository": {
+        "url": "https://github.com/SelfAbandonment/dsh-pstack"
+      },
+      "metadata": {
+        "category": "workflow",
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "pstack",
+          "skills",
+          "workflow"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1765350000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/SelfAbandonment/dsh-pstack",
+            "commit": "a684c1130d3351aaee098811c84aaf6fcb8e35be"
+          },
+          "engines": {}
+        }
+      ]
+    }
+  ]
+}
