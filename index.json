@@ -16,7 +16,7 @@
         {
           "version": "0.1.0",
           "publishTimestamp": 1796914537,
-          "source": {"type": "git", "url": "https://github.com/SelfAbandonment/dsh-pstack", "commit": "d28db0ad26b50295832a7349548e045e375b233e"},
+          "source": {"type": "git", "url": "https://github.com/SelfAbandonment/dsh-pstack", "commit": "6e11185af15210f9634e651daa8bce9fabf99148"},
           "engines": {}
         }
       ]
