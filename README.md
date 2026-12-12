@@ -18,6 +18,27 @@ See `NOTICE` for the exact changes and `LICENSE` for terms.
 - `DSH-ADAPTER.md` mapping every upstream tool name to a DSH tool
 - `DSH-MODELS.md` role-to-route table used by subagents
 
+## v0.2.3 · 日常使用
+
+沿用 65 个技能、22 套流程、24 条原则和 Poteto 预设。无需学习新命令。[查看更新日志](CHANGELOG.md)
+
+在 DSH 中安装指定版本（使用其他配置时，把 `desktop` 换成你的配置名）：
+
+```powershell
+dsh plugin --profile desktop add https://github.com/SelfAbandonment/dsh-pstack/releases/download/v0.2.3/selfabandonment-dsh-pstack-0.2.3.tgz
+```
+
+安装后在新会话中运行 `/pstack-doctor`，确认版本为 `0.2.3`。选中 Poteto 后可以直接描述需求；只想用一次时，试试：
+
+```text
+/poteto-mode 修复订单导出漏行。用同一批订单核对行数，保留正式测试，清掉这次的一次性脚本。
+```
+
+- 小改直接做；跨模块任务分步验收。改动前确认范围，反复失败先换思路。只有确实能分开做的工作才自动派人。
+- 有临时文件时按任务登记。暂停或续做时核对记录；未确认归属的文件保留。异常退出后需恢复原任务，没有常驻后台清理服务。
+- 先看已有项目经验，新规则经同意再保存。结果用日常语言说明，没验证的地方单独列出。
+- 现有 `/pstack-doctor` 同时报告运行工具是否可见。详细规则见 [DSH 适配说明](skills/pstack/DSH-ADAPTER.md) 和 [临时文件交接](skills/pstack/skills/poteto-mode/worker.md)。
+
 ## Install
 
 As a DSH bundle:
@@ -27,7 +48,7 @@ As a DSH bundle:
 plugin_manager install_bundle target=D:\code\dsh-pstack
 
 # or straight from git, once the repository is reachable
-dsh plugin --profile desktop add github:<owner>/dsh-pstack
+dsh plugin --profile desktop add github:SelfAbandonment/dsh-pstack
 ```
 
 The bundle mounts `@deepseek-ai/dsh-skill-filesystem` with a provider rooted at
@@ -68,17 +89,16 @@ notice is preserved in `LICENSE-UPSTREAM-MIT` and must travel with copies.
   ```powershell
   dsh plugin --profile desktop add github:SelfAbandonment/dsh-pstack
   ```
-- **Release tarball (works now)**
+- **Release tarball (v0.2.3)**
   ```powershell
-  pnpm add https://github.com/SelfAbandonment/dsh-pstack/releases/download/v0.1.0/selfabandonment-dsh-pstack-0.1.0.tgz
+  pnpm add https://github.com/SelfAbandonment/dsh-pstack/releases/download/v0.2.3/selfabandonment-dsh-pstack-0.2.3.tgz
   # or point DSH at it:
-  dsh plugin --profile desktop add https://github.com/SelfAbandonment/dsh-pstack/releases/download/v0.1.0/selfabandonment-dsh-pstack-0.1.0.tgz
+  dsh plugin --profile desktop add https://github.com/SelfAbandonment/dsh-pstack/releases/download/v0.2.3/selfabandonment-dsh-pstack-0.2.3.tgz
   ```
 - **Plugin index (Discover)**
   Add this URL in DSH Discover or Settings > Plugin market:
   `https://raw.githubusercontent.com/SelfAbandonment/dsh-pstack/master/index.json`
-  The index is validated with `@deepseek-ai/dsh-plugin-market-index` before every push.
-- **npm** (after a release is published): `dsh plugin add @selfabandonment/dsh-pstack`
+- **npm** (if published to the registry): `dsh plugin add @selfabandonment/dsh-pstack`
 
 ## Publishing
 

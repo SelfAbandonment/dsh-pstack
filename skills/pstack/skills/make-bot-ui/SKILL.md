@@ -8,6 +8,8 @@ disable-model-invocation: true
 ---
 # How to make a bot UI
 
+DSH preflight: before creating files or contacting a service, confirm that both routine creation and secure secret handoff are available via update_state and SendToUser or documented equivalents. If either is missing, report the missing capability and stop. Never request credentials in chat or silently substitute an ordinary form.
+
 Build a page the user clicks. A server on this computer POSTs JSON to a webhook routine. The bot wakes with that JSON. Keep the sender key on the server. Do not put the sender key in the browser, in chat, or in this skill.
 
 ## Create the webhook routine

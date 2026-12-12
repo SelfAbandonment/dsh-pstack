@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Arena
 
+DSH: read ../../DSH-ADAPTER.md before dispatch. Use its worker-first template for every role and enforce scope, budget and artifact handoff. Preserve independent judgments; share only common inputs, never another candidate’s conclusions before independent work. Batch required seats if necessary. Reconcile every assigned slice and its manifest before the final report; missing results are gaps, not passes.
+
 Open a todolist with one entry per phase (Frame, Fan out, Cross-judge, Pick, Graft, Verify) before launching anything.
 
 ## Phase A: Frame

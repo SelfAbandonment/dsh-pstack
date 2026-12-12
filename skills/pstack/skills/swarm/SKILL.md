@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Swarm
 
+DSH: read ../../DSH-ADAPTER.md before dispatch. Use its worker-first template for every role and enforce scope, budget and artifact handoff. When N is unspecified, size to independent slices and available capacity; share evidence pointers instead of duplicating discovery. Batch required seats if necessary. Reconcile every assigned slice and its manifest before the final report; missing results are gaps, not passes.
+
 ## Start
 
 Open a todolist with one entry per phase before launching anything.

@@ -12,7 +12,7 @@ description: "移植自 cursor/plugins/pstack 的严谨工程工作流：22 个 
 
 ## 用法
 
-1. 把任务匹配到下面的 playbook；先用 `todo_write` 把 playbook 的步骤逐条抄成 todo。
+1. 先执行 DSH-ADAPTER.md 的“DSH 任务规则”，按工作量选择以下流程的适用步骤；交付前返回该规则逐项验收和清理。
 2. 按步骤执行。需要并行或隔离上下文时用 `subagent` / `workflow`，brief 规则见 `DSH-ADAPTER.md`。
 3. 写代码前先命名数据形状；跨函数边界先读 `skills/architect/SKILL.md`。
 4. 交付前读 `skills/principle-prove-it-works/SKILL.md`，用真实产物验证，不靠「应该能跑」。
@@ -61,5 +61,5 @@ description: "移植自 cursor/plugins/pstack 的严谨工程工作流：22 个 
 
 - 每条结论给证据：命令输出、文件行号、真实运行的返回值。
 - 不可逆操作（force-push、部署、删数据、对外发消息）先停下来确认；其余自行推进。
-- 子代理 brief 第一行写目标，第二行给绝对路径；不要把大段内容塞进 prompt。
+- 所有派工按 DSH-ADAPTER.md 的统一模板，首行读取 worker.md。
 - 子代理只做被指派的切片，越界改动一律拒绝。

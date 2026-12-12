@@ -1,5 +1,7 @@
 ### Autonomous run
 
+At each round boundary update the existing trail with pending acceptance checks, failed premises and worker manifest pointers per ../worker.md. No new evidence means change approach or report a blocker, not another identical round.
+
 **You own the exit condition. Define done, then drive to it without stopping.**
 
 1. State the exit condition as a checkable predicate before the first iteration (tests green, repro fixed, all N PRs merged, pixel-diff zero).

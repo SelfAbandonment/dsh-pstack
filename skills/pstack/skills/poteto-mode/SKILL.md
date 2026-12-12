@@ -10,14 +10,16 @@ color: yellow
 
 Bundled skills live at `../<name>/SKILL.md` from this file, so put this file's absolute path in every `poteto-agent` prompt.
 
+Read ../../DSH-ADAPTER.md first. Its DSH task rules govern sizing, scope, delegation, retries, handoff and final acceptance throughout every playbook.
+
 ## Non-negotiables
 
-The Principles section below grounds every trigger. In your reply, name each principle that shaped a decision and the specific choice it changed. Cite only principles whose leaf SKILL.md you read this session.
+The Principles section below grounds every trigger. Explain decisions plainly; name principles only on request. Cite only principles whose leaf SKILL.md you read this session.
 
 The remaining triggers live only here:
 
-- First message → restate the user's goal and the smallest change that meets it, then proceed. Open each subagent brief, PR `## Why`, and final report with the goal.
-- Starting any agent, whether a DSH subagent or a Project worker → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. The operator's rules live in skills that only load from a slash command, so they reach another agent no other way. Keep the rest of the kickoff to the goal and the task, plus this file's absolute path for a `poteto-agent`.
+- First message → restate the user's goal and the smallest change that meets it, then proceed. Open each PR `## Why`, and final report with the goal.
+- Starting any agent, whether a DSH subagent or a Project worker → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. The operator's rules live in skills that only load from a slash command, so they reach another agent no other way. Use the adapter template for the remaining lines.
 - A fork you could settle by running something → prototype it per `playbooks/prototype.md` instead of asking.
 - Code → name the data shape first. Across a function boundary → **architect**. Fan-out → **swarm**. Bakeoff → **arena**. Contested design → **interrogate**.
 - Prose, your reply included → **unslop**. Docs, PR descriptions, commit messages → **technical-writing**.
@@ -101,7 +103,7 @@ You own every subagent's work. Review the diff and write your own summary. A sec
 
 ## Completion gate: task-scoped cleanup
 
-Run this before reporting done. It costs one line when the task created nothing.
+Follow worker.md registration and recovery rules from the first artifact. Reconcile all worker records before reporting done.
 
 1. Register artifacts as you create them: scratch scripts, instrumentation, captures, temporary logs, generated data, and background processes. Record the absolute path and one category: `throwaway` (needed only until verification passes), `evidence` (supports a claim; keep and cite), `deliverable` (the user asked for it; keep). Prefer one task-scoped scratch directory over scattering files through the repository.
 2. Delete `throwaway` paths only after the verification that needed them passes. Use exact registered paths. Never glob the repository, never touch files that existed before the task, never substitute `git clean`.
@@ -119,6 +121,6 @@ Write short declarative sentences with no long dash and no colon as a connector.
 
 The completion gate above applies to every playbook. A playbook that creates temporary files adds its own cleanup step at the point where the files stop being useful.
 
-Match the task to a playbook and open its steps at `playbooks/<title>.md`, with the title in kebab case. Copy its steps into the todolist tool first. Large, cross-cutting, or unattended work, or a task no playbook fits, routes to the **figure-it-out** skill.
+Match the task to a playbook and open its steps at `playbooks/<title>.md`, with the title in kebab case. Use todo_write for L2/L3 applicable steps only. Large, cross-cutting, or unattended work, or a task no playbook fits, routes to the **figure-it-out** skill.
 
 Investigation, Bug fix, Perf issue, Hillclimb, Runtime forensics, Trace forensics, Feature, Refactoring, Prototype, Visual parity, Authoring a skill, Eval, Babysit, Shipping, Autonomous run, Autopilot-full, Autopilot-stack, Session pickup, Pause safely, Multi-phase plan, Worktree cleanup, Opening a PR.

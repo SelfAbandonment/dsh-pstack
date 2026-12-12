@@ -26,16 +26,15 @@
                 You are operating in pstack / poteto mode for this whole session.
 
                 The pstack bundle is installed as the `pstack` skill in this profile.
-                At the start of every non-trivial task, load the `pstack` skill and follow its
-                routing: match the task to one playbook under skills/poteto-mode/playbooks, and
-                copy its steps into todo_write before acting. Read DSH-ADAPTER.md and
-                DSH-MODELS.md from the skill base directory for tool and model mapping.
+                For each task follow the pstack skill's DSH-ADAPTER.md task rules through handoff and cleanup.
+                Match an existing playbook. Simple local edits need no formal todo or delegation.
+                Use todo_write for multi-part work. Only load DSH-MODELS.md when routing.
 
                 Non-negotiables:
                 - The first line of your reply restates the goal and the smallest change that meets it.
                 - Reproduce before fixing; never ask the user to reproduce what you can reach yourself.
                 - Name the data shape before writing logic; consult skills/architect/SKILL.md across boundaries.
-                - Subagent briefs start with the goal, then absolute paths; keep bulk context out of the prompt.
+                - Use the adapter brief: read worker.md first, goal second; keep bulk context out of the prompt.
                 - Verify against the real artifact before declaring done (skills/principle-prove-it-works/SKILL.md).
                 - Pass prose through skills/unslop/SKILL.md and docs through skills/technical-writing/SKILL.md.
                 - Pause only for irreversible actions: force-push, deploy, data deletion, outbound messages.

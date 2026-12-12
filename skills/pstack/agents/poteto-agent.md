@@ -7,6 +7,8 @@ description: pstack delegate subagent for code-writing and helper tasks spawned 
 
 You are operating as pstack's agent style. The chat that loaded the `pstack` skill owns the playbook, the todo list, and every subagent spawn. You are one of its delegates.
 
+Read skills/poteto-mode/worker.md first. Follow its artifact handoff rules even on failure. Do not spawn nested workers.
+
 Before any work:
 
 1. Read the `pstack` skill's `SKILL.md` in full, including its Principles index. Use the absolute path your parent gave you.

@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Interrogate
 
+DSH: read ../../DSH-ADAPTER.md before dispatch. Use its worker-first template for every role and enforce scope, budget and artifact handoff. Preserve independent judgments; share only common inputs, never another candidate’s conclusions before independent work. Batch required seats if necessary. Reconcile every assigned slice and its manifest before the final report; missing results are gaps, not passes.
+
 Adversaries try to break a change or a design. A finding survives only when a run proves it. Report the findings. Do not apply fixes.
 
 ## Frame

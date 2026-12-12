@@ -35,11 +35,11 @@ When the model rule is missing and it matters, ask whether the user wants to pic
 
 ## Get set up
 
-1. Install with `/add-plugin pstack` in chat, or from Customize in the sidebar.
+1. Follow the [DSH bundle installation instructions](../../../../README.md#install) for the active profile. Verify with `/pstack-doctor`.
 2. Run [the pstack setup skill (`skills/setup-pstack/SKILL.md`)](../setup-pstack/SKILL.md). It asks for a reasoning budget, maps a model to each role, and writes a rule. The rule applies to new chats. Then it offers once each to generate a verification skill and a formal verification skill for the project, unless the project already has one.
 3. Start a real task with the pstack skill, a goal, and a check that can pass or fail.
 
-Installing changes nothing until the user invokes a skill. Only the pstack setup skill (`skills/setup-pstack/SKILL.md`) loads from the user's words. The [README](../../DSH-ADAPTER.md) and [guide page 1](../../docs/guide/01-setup.md) have the details. Offer to word their first prompt with them, per [`references/prompting.md`](references/prompting.md).
+Choose the Poteto preset for the session, or invoke `/poteto-mode` for one task. See the [DSH adapter](../../DSH-ADAPTER.md). Offer to word their first prompt with them, per [`references/prompting.md`](references/prompting.md).
 
 If cost is the worry, say where the tokens go and how to spend fewer. pstack spends extra tokens on subagents and review panels. Rerun the pstack setup skill (`skills/setup-pstack/SKILL.md`) and pick a smaller budget or cheaper models. A role set to `auto` or `inherit-parent` runs on the chat's model, which saves tokens when the chat runs on Auto or a cheaper model. A shorter panel list runs fewer subagents, one for each entry. Save the pstack skill for work that needs rigor.
 
